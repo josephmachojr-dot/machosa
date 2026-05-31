@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huduma Zetu - Macho SA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://z-cdn-media.chatglm.cn/files/0ac9571d-0331-4ccc-b97f-85d459c6dd01.png?auth_key=1880203615-2cdebf960f4e425e91130e4cdcec243d-0-e0632fb5def086186aab7faf2fe59793" alt="Macho SA Logo">
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html#faq" class="btn-primary-nav">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header" style="background: var(--primary-color); color: white; padding: 80px 0; text-align: center;">
+            <div class="container">
+                <h1>Huduma Zetu</h1>
+                <p>Suluhisho kamili za ubunifu na uchapishaji.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container services-grid-extended">
+                
+                <!-- 1. DESIGN SECTION -->
+                <div class="service-detail-block" data-aos="fade-up">
+                    <div class="service-header">
+                        <i class="fas fa-pen-nib"></i>
+                        <h3>Design</h3>
+                    </div>
+                    <ul class="service-list">
+                        <li>Logo Design</li>
+                        <li>Flyer Design</li>
+                        <li>Poster Design</li>
+                        <li>Packaging Design</li>
+                        <li>Website Design</li>
+                        <li>System Design</li>
+                    </ul>
+                    <p class="service-desc">Tunatengeneza design za ubora wa juu zinazosaidia biashara na taasisi kujitofautisha sokoni.</p>
+                    
+                    <!-- PICHENI ZA DESIGN ZIMEONGEZWA HAPA -->
+                    <div class="service-images-grid">
+                        <img src="https://picsum.photos/seed/logo2/400/300" alt="Logo Design Work">
+                        <img src="https://picsum.photos/seed/flyer2/400/300" alt="Flyer Design Work">
+                        <img src="https://picsum.photos/seed/webdesign/400/300" alt="Web Design Work">
+                    </div>
+                </div>
+
+                <!-- 2. BRANDING SECTION -->
+                <div class="service-detail-block" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-header">
+                        <i class="fas fa-fingerprint"></i>
+                        <h3>Branding</h3>
+                    </div>
+                    <ul class="service-list">
+                        <li>T-shirt Branding</li>
+                        <li>Shop Branding</li>
+                        <li>Office Branding</li>
+                        <li>Business Branding</li>
+                        <li>Event Branding</li>
+                    </ul>
+                    <p class="service-desc">Tunatoa huduma za branding kwa biashara, ofisi, maduka, matukio, na vifaa mbalimbali ili kuongeza utambulisho wa brand yako.</p>
+                    
+                    <!-- PICHENI ZA BRANDING ZIMEONGEZWA HAPA -->
+                    <div class="service-images-grid">
+                        <img src="https://picsum.photos/seed/tshirt2/400/300" alt="T-shirt Branding">
+                        <img src="https://picsum.photos/seed/shopbrand/400/300" alt="Shop Branding">
+                        <img src="https://picsum.photos/seed/officebrand/400/300" alt="Office Branding">
+                    </div>
+                </div>
+
+                <!-- 3. PRINTING SECTION -->
+                <div class="service-detail-block" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-header">
+                        <i class="fas fa-print"></i>
+                        <h3>Printing</h3>
+                    </div>
+                    <ul class="service-list">
+                        <li>Business Cards Printing</li>
+                        <li>Flyer Printing</li>
+                        <li>Poster Printing</li>
+                        <li>Sticker Printing</li>
+                        <li>Banner Printing</li>
+                        <li>Packaging Printing</li>
+                    </ul>
+                    <p class="service-desc">Tunatoa huduma za uchapishaji wa kila aina kwa ubora wa hali ya juu na kwa matumizi ya biashara, matangazo, na matukio.</p>
+                    
+                    <!-- PICHENI ZA PRINTING ZIMEONGEZWA HAPA -->
+                    <div class="service-images-grid">
+                        <img src="https://picsum.photos/seed/card/400/300" alt="Business Cards">
+                        <img src="https://picsum.photos/seed/banner2/400/300" alt="Banner Printing">
+                        <img src="https://picsum.photos/seed/sticker/400/300" alt="Sticker Printing">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2023 Macho SA. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/255616363616" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+        function toggleMenu(){document.getElementById('navbar').classList.toggle('active')}
+    </script>
+</body>
+</html>

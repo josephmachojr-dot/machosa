@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials - Macho SA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Open+Sans:wght=400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://z-cdn-media.chatglm.cn/files/0ac9571d-0331-4ccc-b97f-85d459c6dd01.png?auth_key=1880203615-2cdebf960f4e425e91130e4cdcec243d-0-e0632fb5def086186aab7faf2fe59793" alt="Macho SA Logo">
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="testimonials.html" class="active">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html#faq" class="btn-primary-nav">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header" style="background: var(--primary-color); color: white; padding: 80px 0; text-align: center;">
+            <div class="container">
+                <h1>Ushuhuda wa Wateja</h1>
+                <p>Wateja wetu wanasema nini kuhusu huduma zetu.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">“Macho SA walitengeneza branding ya biashara yetu kwa kiwango cha juu sana. Tunawapendekeza kwa kila anayetafuta ubora.”</p>
+                        <div class="testimonial-author">
+                            <h5>John Doe</h5>
+                            <span>Business Owner</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">“Ujuzi wao wa Design na ulaji wa haraka wa printing umetusaidia kukamilisha kampeni yetu kwa muda.”</p>
+                        <div class="testimonial-author">
+                            <h5>Sarah M.</h5>
+                            <span>Marketing Manager</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">“Ahsante sana kwa website mpya, sasa inafanya kazi vizuri na inavutia wateja wengi.”</p>
+                        <div class="testimonial-author">
+                            <h5>Ali K.</h5>
+                            <span>Director</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2023 Macho SA. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <a href="https://wa.me/255616363616" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <script>function toggleMenu(){document.getElementById('navbar').classList.toggle('active')}</script>
+</body>
+</html>

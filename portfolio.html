@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Macho SA</title>
+    <!-- Font Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --primary-color: #25D366; 
+            --secondary-color: #128C7E;
+            --dark-color: #1a1a1a;
+            --light-bg: #f8f9fa;
+            --text-color: #333;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .text-center { text-align: center; }
+        .section-padding { padding: 80px 0; }
+
+        /* --- BUTTONS --- */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+
+        /* --- HEADER & NAV --- */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-weight: 600;
+            font-size: 15px;
+            color: var(--dark-color);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary-color);
+        }
+
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--primary-color);
+        }
+
+        .btn-primary-nav {
+            background-color: var(--dark-color);
+            color: var(--white) !important;
+            padding: 10px 25px;
+            border-radius: 5px;
+        }
+
+        .btn-primary-nav:hover {
+            background-color: var(--primary-color);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--dark-color);
+        }
+
+        /* --- PAGE HEADER --- */
+        .page-header {
+            background: linear-gradient(135deg, var(--dark-color), #2c3e50);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        /* --- PORTFOLIO SECTION --- */
+        .portfolio-filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: 2px solid #ddd;
+            padding: 8px 25px;
+            border-radius: 30px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: #666;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            border-color: var(--primary-color);
+            background: var(--primary-color);
+            color: var(--white);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background: var(--white);
+            aspect-ratio: 4/3;
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0;
+            transition: var(--transition);
+            padding: 20px;
+            color: var(--white);
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-overlay h4 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            transform: translateY(20px);
+            transition: 0.4s ease;
+            font-weight: 700;
+        }
+
+        .portfolio-overlay p {
+            font-size: 0.9rem;
+            transform: translateY(20px);
+            transition: 0.4s ease 0.1s;
+            opacity: 0.9;
+        }
+
+        .portfolio-item:hover .portfolio-overlay h4,
+        .portfolio-item:hover .portfolio-overlay p {
+            transform: translateY(0);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--dark-color);
+            color: #ccc;
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        /* --- WHATSAPP FLOAT --- */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .mobile-menu-btn { display: block; }
+            
+            #navbar {
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.4s ease-out;
+            }
+
+            #navbar.active {
+                max-height: 400px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                padding: 20px;
+                gap: 15px;
+            }
+
+            .page-header h1 { font-size: 2rem; }
+            .portfolio-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://z-cdn-media.chatglm.cn/files/0ac9571d-0331-4ccc-b97f-85d459c6dd01.png?auth_key=1880203615-2cdebf960f4e425e91130e4cdcec243d-0-e0632fb5def086186aab7faf2fe59793" alt="Macho SA Logo">
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html#faq" class="btn-primary-nav">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Portfolio Yetu</h1>
+                <p>Mchanganyiko wa ubunifu wa kipekee, kuanzia Logo, Branding, Print hadi Mtandao.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <!-- Filters -->
+                <div class="portfolio-filters">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">Logos</button>
+                    <button class="filter-btn">Branding</button>
+                    <button class="filter-btn">Print</button>
+                </div>
+
+                <!-- Portfolio Grid -->
+                <div class="portfolio-grid">
+                    
+                    <!-- 1. Logo Design (Geometric Construction) -->
+                    <div class="portfolio-item" data-category="logos">
+                        <img src="https://z-cdn-media.chatglm.cn/files/1c9017ad-d883-443b-86e1-e481a79182de.jpg?auth_key=1880210381-6944f0dedb114b7d8b0f82f2e4e49816-0-38d5b8e6aad881790a7148649a1fcb14" alt="Geometric Logo Design">
+                        <div class="portfolio-overlay">
+                            <h4>Logo ya Kijiometri</h4>
+                            <p>Ubunifu wa kisasa wa logo ukizingatia mistari na umbo.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2. Event Flyer (Church Event) -->
+                    <div class="portfolio-item" data-category="print">
+                        <img src="https://z-cdn-media.chatglm.cn/files/2eda3708-ce42-41c6-bb04-762b46002eb5.jpg?auth_key=1880210381-2c97e352331942888270b9a49fff0506-0-c2dd9d402710795ce6094bfe2208dc63" alt="Church Flyer Design">
+                        <div class="portfolio-overlay">
+                            <h4>Flya ya Kanisa</h4>
+                            <p>Matangazo ya hafla ya dini yenye muundo wa kuvutia.</p>
+                        </div>
+                    </div>
+
+                    <!-- 3. Agency New (Breaking News Branding) -->
+                    <div class="portfolio-item" data-category="branding">
+                        <img src="https://z-cdn-media.chatglm.cn/files/1f7a96b1-ef48-4582-9ab8-13883358c69d.jpg?auth_key=1880210381-801f362cf0904fc0a0db91dd644c48cb-0-5750921873027cfb400851130e093ba0" alt="Breaking News Branding">
+                        <div class="portfolio-overlay">
+                            <h4>Breaking News Branding</h4>
+                            <p>Muonekano wa alama za habari za haraka na dharura.</p>
+                        </div>
+                    </div>
+
+                    <!-- 4. Retail Shop (Food Shop Banner) -->
+                    <div class="portfolio-item" data-category="branding">
+                        <img src="https://z-cdn-media.chatglm.cn/files/c9ca0786-3678-4881-bb9b-24e21ea76855.jpg?auth_key=1880210381-9648e9a61960437fa44668cff519a763-0-87306e3e3d5021ffe65dc159b9ab0990" alt="Food Shop Banner">
+                        <div class="portfolio-overlay">
+                            <h4>Bango la Chakula</h4>
+                            <p>Tangazo kubwa la duka la chakula na punguzo.</p>
+                        </div>
+                    </div>
+
+                    <!-- 5. Company Website (Education Dashboard) -->
+                    <div class="portfolio-item" data-category="branding">
+                        <img src="https://z-cdn-media.chatglm.cn/files/fd35fff6-f9ac-4680-8cc5-f2cb45d5ce1c.jpg?auth_key=1880210381-eb784526c5344cff8f0d9ba1df214df3-0-e0e752d52d01ab405fac7a1ba59763f1" alt="Educational Website UI">
+                        <div class="portfolio-overlay">
+                            <h4>Dashboard ya Elimu</h4>
+                            <p>Kubuni muundo wa mtandao wa elimu (UI/UX).</p>
+                        </div>
+                    </div>
+
+                    <!-- 6. KI JOGOO VODKA (Product Labeling) -->
+                    <div class="portfolio-item" data-category="branding">
+                        <img src="https://z-cdn-media.chatglm.cn/files/3ceef3de-6325-408a-9ca5-1505fa677515.jpeg?auth_key=1880210647-2f8a65ed045546a688628e90c2f8af7a-0-b80f3a3306fe0fe9024078080b817fd6" alt="KI JOGOO VODKA Design">
+                        <div class="portfolio-overlay">
+                            <h4>Uboreshaji wa Bidhaa</h4>
+                            <p>Labeli na muonekano wa chupa ya Vodka (KI JOGOO).</p>
+                        </div>
+                    </div>
+
+                    <!-- 7. EKEMOLI (Microfinance Poster) -->
+                    <div class="portfolio-item" data-category="print">
+                        <img src="https://z-cdn-media.chatglm.cn/files/fb8a3158-251d-4f43-b356-7afbebc7806a.jpg?auth_key=1880210647-32d4aa59cd0b43eb916af71958e5bd65-0-9972f8ec96c76a3f6b4e663a24673d28" alt="Ekemoli Microfinance Poster">
+                        <div class="portfolio-overlay">
+                            <h4>Posta ya Mikopo</h4>
+                            <p>Matangazo ya huduma ya mikopo rahisi na nafuu.</p>
+                        </div>
+                    </div>
+
+                    <!-- 8. Mama Jack Cash Point -->
+                    <div class="portfolio-item" data-category="print">
+                        <img src="https://z-cdn-media.chatglm.cn/files/8845072e-7f0c-48a3-b4eb-72a71eef98b8.png?auth_key=1880212724-4458681c94234494a7587f5811f7e2d2-0-527a1827e06ad617d329041da4267fec" alt="Mama Jack Cash Point">
+                        <div class="portfolio-overlay">
+                            <h4>Mama Jack Cash Point</h4>
+                            <p>Poster ya huduma za malipo za kifedha na bili.</p>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="text-center" style="margin-top: 50px;">
+                    <a href="contact.html" class="btn btn-primary">Pata Kazi Kama Hii</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2023 Macho SA. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/255616363616" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function toggleMenu() {
+            const navbar = document.getElementById('navbar');
+            navbar.classList.toggle('active');
+        }
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.innerText.toLowerCase();
+
+                portfolioItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    if (filterValue === 'all' || category === filterValue) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macho SA - Creative Design, Branding & Printing</title>
+    
+    <!-- 1. Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- 2. Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- 3. CSS Stylesheet (Style.css mpya) -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- 4. AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <!-- URL ya picha ya Macho SA Logo -->
+                <img src="https://z-cdn-media.chatglm.cn/files/0ac9571d-0331-4ccc-b97f-85d459c6dd01.png?auth_key=1880203615-2cdebf960f4e425e91130e4cdcec243d-0-e0632fb5def086186aab7faf2fe59793" alt="Macho SA Logo">
+            </a>
+            
+            <!-- Mobile Menu Button -->
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <!-- Navigation Links -->
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active"><span class="lang-sw">Home</span><span class="lang-en" style="display:none">Home</span></a></li>
+                    <li><a href="about.html"><span class="lang-sw">About Us</span><span class="lang-en" style="display:none">About Us</span></a></li>
+                    <li><a href="services.html"><span class="lang-sw">Services</span><span class="lang-en" style="display:none">Services</span></a></li>
+                    <li><a href="portfolio.html"><span class="lang-sw">Portfolio</span><span class="lang-en" style="display:none">Portfolio</span></a></li>
+                    <li><a href="testimonials.html"><span class="lang-sw">Testimonials</span><span class="lang-en" style="display:none">Testimonials</span></a></li>
+                    <li><a href="contact.html"><span class="lang-sw">Contact</span><span class="lang-en" style="display:none">Contact</span></a></li>
+                    <li><a href="contact.html#faq" class="btn-primary-nav"><span class="lang-sw">FAQ</span><span class="lang-en" style="display:none">FAQ</span></a></li>
+                    
+                    <!-- Language Switcher -->
+                    <li style="margin-left: 15px; display: flex; gap: 5px; border-left: 1px solid #ddd; padding-left: 10px;">
+                        <button onclick="switchLang('sw')" class="lang-btn active">SW</button>
+                        <button onclick="switchLang('en')" class="lang-btn">EN</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero hero-modern">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content" data-aos="fade-up" data-aos-duration="1000">
+                
+                <span class="hero-subtitle lang-sw">UBUNIFU NA UWEZO</span>
+                <span class="hero-subtitle lang-en" style="display:none">CREATIVITY & EXCELLENCE</span>
+                
+                <h1 class="lang-sw">Macho SA<br><span>Design, Branding & Printing</span></h1>
+                <h1 class="lang-en" style="display:none">Macho SA<br><span>Design, Branding & Printing</span></h1>
+                
+                <p class="lang-sw">Tunatoa huduma za kisasa za design, branding, na printing kwa biashara, taasisi, na matukio. Jenga taswira bora ya brand yako nasi.</p>
+                <p class="lang-en" style="display:none">We provide modern design, branding, and printing services for businesses, institutions, and events. Build a better brand image with us.</p>
+                
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn btn-primary lang-sw">Pata Bei</a>
+                    <a href="contact.html" class="btn btn-primary lang-en" style="display:none">Get a Quote</a>
+                    
+                    <a href="portfolio.html" class="btn btn-outline lang-sw">Angalia Kazi</a>
+                    <a href="portfolio.html" class="btn btn-outline lang-en" style="display:none">View Portfolio</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION (Matching your request) -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="text-center" data-aos="fade-up">
+                    <h2 class="section-title">Huduma Zetu</h2>
+                    <p class="section-subtitle">Suluhisho kamili chini ya paa moja.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Design Card -->
+                    <div class="service-category" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-icon">
+                            <i class="fas fa-pen-nib"></i>
+                        </div>
+                        <h3>Design</h3>
+                        <p>Logo, Flyers, Web Design, na zingine.</p>
+                    </div>
+
+                    <!-- Branding Card -->
+                    <div class="service-category" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-icon">
+                            <i class="fas fa-fingerprint"></i>
+                        </div>
+                        <h3>Branding</h3>
+                        <p>T-shirt, Shop, Office, na Event Branding.</p>
+                    </div>
+
+                    <!-- Printing Card -->
+                    <div class="service-category" data-aos="fade-up" data-aos-delay="300">
+                        <div class="service-icon">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <h3>Printing</h3>
+                        <p>Business Cards, Banners, Posters, na Stickers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK SLIDER (Left to Right) -->
+        <section class="work-slider-section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 40px;">
+                    <h2 class="section-title" style="color:white; font-size: 2rem;">Kazi Zilizopita Hivi Karibuni</h2>
+                    <p style="color: #ccc;">Miradi tuliyokamilisha kwa wateja wetu</p>
+                </div>
+
+                <div class="work-slider-track">
+                    <!-- Slide 1 -->
+                    <div class="slide-item">
+                        <img src="https://picsum.photos/seed/logo1/400/300" alt="Logo Design">
+                        <div class="slide-overlay">
+                            <h4>Logo Design</h4>
+                            <p>Tech Startups</p>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="slide-item">
+                        <img src="https://picsum.photos/seed/flyer1/400/300" alt="Event Flyer">
+                        <div class="slide-overlay">
+                            <h4>Event Flyer</h4>
+                            <p>Music Festival</p>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="slide-item">
+                        <img src="https://picsum.photos/seed/print1/400/300" alt="Banner Printing">
+                        <div class="slide-overlay">
+                            <h4>Banner</h4>
+                            <p>Outdoor Ad</p>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="slide-item">
+                        <img src="https://picsum.photos/seed/brand1/400/300" alt="Shop Branding">
+                        <div class="slide-overlay">
+                            <h4>Shop Branding</h4>
+                            <p>Retail Store</p>
+                        </div>
+                    </div>
+                    <!-- Slide 5 -->
+                    <div class="slide-item">
+                        <img src="https://picsum.photos/seed/web1/400/300" alt="Website">
+                        <div class="slide-overlay">
+                            <h4>Website</h4>
+                            <p>Corporate</p>
+                        </div>
+                    </div>
+                    <!-- Slide 6 -->
+                    <div class="slide-item">
+                        <img src="https://picsum.photos/seed/tshirt/400/300" alt="T-shirt">
+                        <div class="slide-overlay">
+                            <h4>Uniforms</h4>
+                            <p>Staff Wear</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY CHOOSE US -->
+        <section class="section-padding" style="background-color: var(--primary-color); color: white;">
+            <div class="container">
+                <div class="text-center" data-aos="fade-up">
+                    <h2 class="section-title lang-sw">Kwa Nini Macho SA?</h2>
+                    <h2 class="section-title lang-en" style="display:none">Why Choose Macho SA?</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-item" data-aos="fade-right">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4 class="lang-sw">Ubora wa Juu</h4><h4 class="lang-en" style="display:none">High Quality</h4>
+                            <p class="lang-sw">Tunahakikisha kila kazi inatoka kwa kiwango cha juu.</p>
+                            <p class="lang-en" style="display:none">We ensure every job is of the highest standard.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item" data-aos="fade-up">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 class="lang-sw">Haraka Tunakamilisha</h4><h4 class="lang-en" style="display:none">Fast Delivery</h4>
+                            <p class="lang-sw">Tunaheshimu muda wako na kukamilisha kazi kwa wakati.</p>
+                            <p class="lang-en" style="display:none">We respect your time and complete work on schedule.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item" data-aos="fade-left">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <div>
+                            <h4 class="lang-sw">Bei Nafuu</h4><h4 class="lang-en" style="display:none">Affordable Prices</h4>
+                            <p class="lang-sw">Tunakupa bei inayolingana na bajeti yako.</p>
+                            <p class="lang-en" style="display:none">We offer prices that fit your budget.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="https://z-cdn-media.chatglm.cn/files/0ac9571d-0331-4ccc-b97f-85d459c6dd01.png?auth_key=1880203615-2cdebf960f4e425e91130e4cdcec243d-0-e0632fb5def086186aab7faf2fe59793" alt="Macho SA Logo">
+            </div>
+            <p>&copy; 2023 Macho SA. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/255616363616" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- AOS Script (For Animations) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script>
+        // Init AOS Animation
+        AOS.init();
+
+        // Language Switcher Function
+        function switchLang(lang) {
+            // Show/Hide Swahili elements
+            const swElements = document.querySelectorAll('.lang-sw');
+            swElements.forEach(el => {
+                el.style.display = lang === 'sw' ? (el.tagName === 'SPAN' ? 'inline' : 'block') : 'none';
+            });
+
+            // Show/Hide English elements
+            const enElements = document.querySelectorAll('.lang-en');
+            enElements.forEach(el => {
+                el.style.display = lang === 'en' ? (el.tagName === 'SPAN' ? 'inline' : 'block') : 'none';
+            });
+
+            // Toggle Active State on Buttons
+            const btns = document.querySelectorAll('.lang-btn');
+            btns.forEach(btn => btn.classList.remove('active'));
+            if(lang === 'sw') btns[0].classList.add('active');
+            else btns[1].classList.add('active');
+        }
+
+        // Mobile Menu Toggle Function
+        function toggleMenu() {
+            const nav = document.getElementById('navbar');
+            nav.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

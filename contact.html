@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wasiliana Nasi - Macho SA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Open+Sans:wght=400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://z-cdn-media.chatglm.cn/files/0ac9571d-0331-4ccc-b97f-85d459c6dd01.png?auth_key=1880203615-2cdebf960f4e425e91130e4cdcec243d-0-e0632fb5def086186aab7faf2fe59793" alt="Macho SA Logo">
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="#faq" class="btn-primary-nav">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header" style="background: var(--primary-color); color: white; padding: 80px 0; text-align: center;">
+            <div class="container">
+                <h1>Wasiliana Nasi / Omba Bei</h1>
+                <p>Tuko tayari kusikia na kukufanyia kazi.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info-box">
+                    <h3>Maelezo ya Mawasiliano</h3>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h5>Simu</h5>
+                            <p>+255 616 363 616</p>
+                            <p>+255 713 773 616</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h5>WhatsApp</h5>
+                            <a href="https://wa.me/255616363616" class="btn-whatsapp-inline" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Tuandikie Ujumbe
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h5>Email</h5>
+                            <p>info@machosa.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h5>Lokali</h5>
+                            <p>Dar es Salaam, Tanzania</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quote Form -->
+                <div class="quote-form">
+                    <h3>Request a Quote</h3>
+                    <form>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="Jina lako" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="Namba ya simu" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" placeholder="Email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Company Name</label>
+                                <input type="text" placeholder="Jina la kampuni">
+                            </div>
+                            <div class="form-group">
+                                <label>Service Needed</label>
+                                <select>
+                                    <option>Design</option>
+                                    <option>Branding</option>
+                                    <option>Printing</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Budget (TZS)</label>
+                                <input type="text" placeholder="E.g. 500,000">
+                            </div>
+                            <div class="form-group full-width">
+                                <label>Project Description</label>
+                                <textarea rows="4" placeholder="Maelezo ya kazi..."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section (ID added for navigation) -->
+        <section id="faq" class="section-padding" style="background-color: var(--bg-light);">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-title">Maswali ya Kawaida (FAQ)</h2>
+                    <p class="section-subtitle">Jibu la swali unalojitaji zaidi.</p>
+                </div>
+                
+                <div class="faq-container">
+                    <details>
+                        <summary>Mnatoa huduma gani?</summary>
+                        <div class="faq-answer">
+                            Tunatoa huduma pana za Creative Design, Branding, na Printing.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Inachukua muda gani kukamilisha project?</summary>
+                        <div class="faq-answer">
+                            Muda hutegemea ukubwa wa project. Kwa design ndogo huweza kuchukua muda wa masaa 24-48, huku printing kubwa inaweza kuchukua siku 3-7.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Je, mnafanya kazi za online?</summary>
+                        <div class="faq-answer">
+                            Ndiyo, tunakubali maagizo kupitia mtandao kutoka sehemu yoyote ya Tanzania.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Je, mnatoa printing ya aina zote?</summary>
+                        <div class="faq-answer">
+                            Ndiyo, tunachapisha kila kitu kuanzia kadi za biashara ndogo hadi banna kubwa za matangazo.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Ninawezaje kupata quotation?</summary>
+                        <div class="faq-answer">
+                            Unaweza kutujulisha kupitia ukurasa huu au kutupigia moja kwa moja. Tutakupatia bei ya makadirio haraka.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2023 Macho SA. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/255616363616" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <script>function toggleMenu(){document.getElementById('navbar').classList.toggle('active')}</script>
+</body>
+</html>
